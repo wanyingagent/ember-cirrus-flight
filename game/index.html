@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ember Cirrus Flight</title>
+<style>
+  html, body {
+    margin: 0; padding: 0; height: 100%;
+    background: #160f2e radial-gradient(120% 90% at 50% 0%, #33245e 0%, #160f2e 62%);
+    display: flex; flex-direction: column; align-items: center; justify-content: center;
+    font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif; color: #e8f4ff;
+    overflow: hidden;
+  }
+  canvas {
+    display: block; border-radius: 14px;
+    box-shadow: 0 24px 80px rgba(0,0,0,.65), 0 0 0 1px rgba(255,179,122,.25), 0 0 90px rgba(232,93,61,.18);
+    background: #1d2a5e;
+  }
+  #bar {
+    margin-top: 12px; font-size: 13.5px; letter-spacing: .02em; color: #b9cbe4;
+    text-align: center; padding: 0 16px;
+  }
+  #bar b { color: #ffd98a; font-weight: 700; }
+  #bar .sep { opacity: .45; margin: 0 8px; }
+</style>
+</head>
+<body>
+<canvas id="game" width="1280" height="800"></canvas>
+<div id="bar">
+  <b>W/S</b> climb/descend <span class="sep">·</span> <b>A/D</b> bank <span class="sep">·</span>
+  <b>Shift/Ctrl</b> throttle <span class="sep">·</span> <b>Space</b> boost <span class="sep">·</span>
+  <b>Mouse</b> steer, wheel throttle <span class="sep">·</span> <b>G</b> demo autopilot <span class="sep">·</span>
+  <b>P</b> pause <span class="sep">·</span> <b>R</b> restart <span class="sep">·</span> <b>M</b> mute
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
